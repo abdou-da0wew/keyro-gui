@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem in Keyro GUI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach face captures, model files, passwords, tokens, or unredacted authentication logs.
+  - type: input
+    id: gui-version
+    attributes:
+      label: Keyro GUI version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: backend-version
+    attributes:
+      label: Keyro CLI version
+      placeholder: "keyro 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution and version
+      placeholder: "Ubuntu 26.04"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact UI action or command.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and redacted logs
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed face data, model files, passwords, tokens, usernames, and sensitive paths.
+          required: true
